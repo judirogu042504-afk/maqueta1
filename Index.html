@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tienda Creativa | Tattoo & Food</title>
+  <meta name="description" content="Tienda creativa inspirada en tatuajes y gastronomía">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <nav class="navbar container">
+
+    <!-- Logo -->
+    <a href="#" class="nav-logo">
+      <img src="Img/bird_2.jpg" alt="Logo de la marca">
+    </a>
+
+    <!-- Buscador -->
+    <div class="nav-search">
+      <input type="search" placeholder="Buscar..." aria-label="Buscar">
+    </div>
+
+    <!-- Botón menú mobile -->
+    <button class="nav-toggle" aria-label="Abrir menú">
+      ☰
+    </button>
+
+    <!-- Menú -->
+    <ul class="nav-menu">
+
+      <li class="dropdown">
+        <button class="dropdown-btn">
+          Servicios
+          <span class="arrow">▾</span>
+        </button>
+
+        <ul class="dropdown-menu">
+          <li><a href="#">Tatuajes</a></li>
+          <li><a href="#">Comida</a></li>
+          <li><a href="#">Eventos</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Novedades</a></li>
+      <li><a href="#">Contacto</a></li>
+
+      <li class="nav-cart">
+        <button aria-label="Carrito">
+          🛒 <span id="cart-count">0</span>
+        </button>
+      </li>
+
+    </ul>
+
+  </nav>
+</header>
+
+<main>
+
+<section class="carousel">
+  <div class="carousel-track">
+    <div class="carousel-slide">
+      <img src="Img/5565945.jpg" alt="Producto destacado">
+    </div>
+    <div class="carousel-slide">
+      <img src="Img/7903048.jpg" alt="Producto destacado">
+    </div>
+    <div class="carousel-slide">
+      <img src="Img/7947102.jpg" alt="Producto destacado">
+    </div>
+  </div>
+</section>
+
+<section class="products container">
+  <h2 class="section-title">Nuestros Productos</h2>
+
+  <div class="product-grid">
+
+    <!-- PRODUCTO 1 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/delicioso-goulash-listo-para-cenar.jpg" alt="Producto 1">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 1</h3>
+        <p class="price">$45.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Tatuaje minimalista en tinta negra con diseño exclusivo.</p>
+          <ul>
+            <li>✔ Diseño personalizado</li>
+            <li>✔ Sesión incluida</li>
+            <li>✔ Asesoría previa</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 1">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+    <!-- PRODUCTO 2 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/11252.jpg" alt="Producto 2">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 2</h3>
+        <p class="price">$30.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Comida artesanal estilo street food.</p>
+          <ul>
+            <li>✔ Ingredientes frescos</li>
+            <li>✔ Preparación al momento</li>
+            <li>✔ Receta de la casa</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 2">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+    <!-- PRODUCTO 3 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/delicioso-goulash-listo-para-cenar.jpg" alt="Producto 3">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 3</h3>
+        <p class="price">$60.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Tatuaje mediano con estilo tradicional.</p>
+          <ul>
+            <li>✔ Boceto previo</li>
+            <li>✔ Color o negro</li>
+            <li>✔ Cuidado post tatuaje</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 3">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+    <!-- PRODUCTO 4 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/11252.jpg" alt="Producto 4">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 4</h3>
+        <p class="price">$25.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Bebida artesanal refrescante.</p>
+          <ul>
+            <li>✔ Natural</li>
+            <li>✔ Sin conservantes</li>
+            <li>✔ Receta original</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 4">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+    <!-- PRODUCTO 5 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/delicioso-goulash-listo-para-cenar.jpg" alt="Producto 5">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 5</h3>
+        <p class="price">$80.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Tatuaje grande completamente personalizado.</p>
+          <ul>
+            <li>✔ Diseño exclusivo</li>
+            <li>✔ Varias sesiones</li>
+            <li>✔ Seguimiento</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 5">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+    <!-- PRODUCTO 6 -->
+    <article class="product-card">
+      <div class="product-header">
+        <img src="Img/11252.jpg" alt="Producto 6">
+      </div>
+
+      <div class="product-body">
+        <h3>Producto 6</h3>
+        <p class="price">$35.000</p>
+
+        <button class="toggle-info">Ver detalles</button>
+
+        <div class="product-info">
+          <p>Combo gastronómico especial.</p>
+          <ul>
+            <li>✔ Plato + bebida</li>
+            <li>✔ Porción generosa</li>
+            <li>✔ Precio especial</li>
+          </ul>
+        </div>
+
+        <button class="add-cart" data-product="Producto 6">
+          Agregar al carrito
+        </button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<section class="reservation">
+  <h2>Reserva con Nosotros</h2>
+  <button id="reserve-btn">Reservar ahora</button>
+</section>
+
+</main>
+<section class="creators container">
+  <h2 class="section-title">Creadores</h2>
+
+  <div class="creators-grid">
+
+    <!-- CREADOR 1 -->
+    <article class="creator-card">
+      <div class="creator-image">
+        <img src="Img/WhatsApp Image 2025-12-12 at 6.47.36 PM (1).jpeg" alt="Creador 1">
+      </div>
+
+      <div class="creator-info">
+        <h3>Nombre Creador 1</h3>
+        <p class="role">Tatuador & Artista Visual</p>
+        <p class="bio">
+          Apasionado por el arte, la tinta y la cultura urbana.
+        </p>
+
+        <div class="creator-social">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CREADOR 2 -->
+    <article class="creator-card">
+      <div class="creator-image">
+        <img src="Img/WhatsApp Image 2025-12-12 at 6.47.36 PM (1).jpeg" alt="Creador 2">
+      </div>
+
+      <div class="creator-info">
+        <h3>Nombre Creador 2</h3>
+        <p class="role">Chef & Creador de Contenido</p>
+        <p class="bio">
+          Cocina creativa, experiencias y sabor con identidad.
+        </p>
+
+        <div class="creator-social">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- BLOQUE LOGO -->
+    <div class="footer-box footer-logo">
+      <img src="Img/bird_2.jpg" alt="Logo de la marca">
+      <p class="footer-tagline">
+        Tattoo • Food • Cultura
+      </p>
+    </div>
+
+    <!-- BLOQUE CONTACTO -->
+    <div class="footer-box footer-contact">
+      <h4>Contacto</h4>
+      <p>Email: contacto@empresa.com</p>
+      <p>Ciudad: Bogotá, Colombia</p>
+      <p>WhatsApp: +57 300 000 0000</p>
+    </div>
+
+    <!-- BLOQUE REDES -->
+    <div class="footer-box footer-social">
+      <h4>Síguenos</h4>
+
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Todos los derechos reservados</p>
+  </div>
+</footer>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
